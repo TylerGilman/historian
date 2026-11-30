@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+*.db
+/historian
+*.mp4
+*.mkv
+.env
