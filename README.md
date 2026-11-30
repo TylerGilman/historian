@@ -58,7 +58,7 @@ Historian is a powerful, lightning fast, yet user-friendly video compilation edi
 
 4. Install required packages:
    ```
-   pip install -r requirments.txt
+   pip install -r requirements.txt
    ```
 
 5. Install FFmpeg:
